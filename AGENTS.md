@@ -8,7 +8,7 @@ This is a public repository. Treat its contents, commit history, pull requests, 
 - Distinguish explicit user preferences from observed project practices, recommendations, and uncertainty. Do not promote observations into universal preferences without confirmation.
 - Cite public primary sources for repository-specific claims. Identify limitations and distinguish what source files show from unverified enforcement or behavior.
 - Keep project-specific guidance scoped to the projects and contexts that support it. Follow the target project's current instructions rather than treating this repository as a universal policy.
-- Preserve deliberate user exclusions and approved edits. Update publication dates or snapshot descriptions only when justified by the evidence.
+- Preserve deliberate user exclusions and approved edits. Avoid hardcoded dates and numerical details in prose; retain important limitations and link to current evidence.
 
 ## Public information boundary
 
